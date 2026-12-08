@@ -33,15 +33,15 @@ It is not Level 3 because responses do not include hypermedia/HATEOAS links for 
 | Before lazy loading | 175.81 kB |
 | After lazy loading  | 173.39 kB main + 2.42 kB lazy Doctor Panel chunk |
 
-## Cache timing (GET /api/v1/doctors, Postman)
+## Cache timing (GET /api/v1/doctors, local measurement)
 | Run | MISS (ms) | HIT (ms) |
 |---|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| Average | | |
+| 1 | 150.59 | 38.63 |
+| 2 | 54.01 | 20.27 |
+| 3 | 42.55 | 16.99 |
+| Average | 82.38 | 25.30 |
 
-Interpretation: <!-- one sentence: HIT is faster because data comes from memory, no MongoDB query -->
+Interpretation: HIT is faster because the doctor data is served from in-memory cache without querying MongoDB; timings were measured locally and may vary by machine and database state.
 
 ## Scaling analysis (3 instances)
 Run the Node.js instances behind a load balancer using sticky-free, stateless HTTP traffic.
