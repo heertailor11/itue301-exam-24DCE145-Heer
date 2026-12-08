@@ -1,0 +1,17 @@
+body{font-family:system-ui,sans-serif;margin:0;background:#f4f7f6;color:#1d2b2a}
+nav{display:flex;gap:16px;align-items:center;padding:12px 24px;background:#0f5e57}
+nav a,nav button{color:#fff;text-decoration:none;background:none;border:0;font-size:15px;cursor:pointer}
+nav .brand{font-weight:700;font-size:18px;margin-right:auto}
+.page{max-width:760px;margin:24px auto;padding:0 16px}
+form{display:flex;flex-direction:column;gap:12px;background:#fff;padding:20px;border-radius:8px}
+input,select,button.primary{padding:10px;font-size:15px;border:1px solid #b9c7c5;border-radius:6px}
+button.primary{background:#0f5e57;color:#fff;border:0;cursor:pointer}
+.card{background:#fff;border-radius:8px;padding:14px 16px;margin:12px 0;border-left:5px solid #0f5e57}
+.row{display:flex;justify-content:space-between;align-items:center}
+.pill{color:#fff;padding:2px 10px;border-radius:12px;font-size:13px}
+.tag{background:#6c3fc5;color:#fff;padding:2px 8px;border-radius:4px;font-size:12px;margin-left:8px}
+.cancel{background:#c0392b;color:#fff;border:0;padding:6px 12px;border-radius:5px;cursor:pointer}
+.status{background:#2980b9;color:#fff;border:0;padding:6px 12px;border-radius:5px;cursor:pointer}
+.status:disabled,.cancel:disabled{opacity:.65;cursor:not-allowed}
+.filters{display:flex;gap:12px;margin:12px 0}
+.err{color:#c0392b}.ok{color:#1e8449}
